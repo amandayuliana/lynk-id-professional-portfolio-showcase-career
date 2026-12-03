@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Career showcase portfolio of Ethan Carter — projects, experience, education and achievements.">
+<title>Ethan Carter — Career Showcase</title>
+<style>
+:root{
+ --ink:#252522;--muted:#77766f;--line:#dedbd2;--cream:#eee9df;--paper:#f8f6f0;
+ --white:#fffefa;--softblack:#343430;--accent:#9b927f;--dark:#242421;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(248,246,240,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:13px;font-weight:850;letter-spacing:2px}.brand span{color:#9b927f}
+nav{display:flex;align-items:center;gap:23px}nav a{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:700}nav a:hover{color:var(--ink)}
+nav .nav-btn{border:1px solid #aaa598;padding:9px 13px;color:var(--ink)}
+.hero{background:var(--dark);color:var(--white);padding:90px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"EC";position:absolute;right:5%;top:8%;font-family:Georgia,serif;font-size:clamp(180px,30vw,390px);line-height:1;color:rgba(255,255,255,.035);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:70px}
+.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:#c4bba9;font-weight:800}
+.eyebrow:before{content:"";display:inline-block;width:28px;height:1px;background:#c4bba9;vertical-align:middle;margin-right:11px}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+h1{font-size:clamp(52px,7vw,86px);line-height:1.01;letter-spacing:-3px;margin:20px 0}
+h1 em{color:#c7bda9;font-style:italic}
+.hero-copy{max-width:570px;color:#c7c5bd;font-size:14px;line-height:1.9}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border:1px solid #aaa598;transition:.2s}
+.btn-light{background:var(--cream);border-color:var(--cream);color:var(--ink)}.btn-light:hover{background:#fff}
+.btn-outline{color:#fff;border-color:#77766f}.btn-outline:hover{border-color:#eee9df;color:#eee9df}
+.hero-stats{display:flex;gap:34px;margin-top:44px;padding-top:20px;border-top:1px solid #4a4943;max-width:540px}
+.stat strong{display:block;font:26px Georgia,serif;color:#f2eee5}.stat span{font-size:9px;color:#b9b6ad;text-transform:uppercase;letter-spacing:1px}
+.visual{max-width:360px;margin-left:auto;width:100%}
+.portrait{aspect-ratio:4/5;background:linear-gradient(145deg,#77766f,#454540);display:grid;place-items:center;position:relative;border:1px solid #68675f}
+.portrait:before{content:"";position:absolute;inset:15px;border:1px solid #ffffff35}
+.initials{font:110px Georgia,serif;color:#e8e1d4;letter-spacing:-10px}
+.visual-caption{display:flex;justify-content:space-between;color:#b9b6ad;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;padding-top:12px}
+section.section{padding:82px 0}.section.light{background:var(--white)}.section.dark-soft{background:var(--cream)}
+.section-top{display:grid;grid-template-columns:.45fr 1.55fr;gap:32px;margin-bottom:40px;align-items:start}
+.num{font-size:10px;letter-spacing:2px;color:#8a806d;font-weight:850;padding-top:10px}
+h2{font-size:clamp(36px,4.8vw,54px);line-height:1.08;letter-spacing:-1.7px;margin:0}
+.lead{max-width:650px;color:var(--muted);font-size:13px;margin:13px 0 0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:85px}
+.about-statement{font:26px/1.5 Georgia,serif;margin:0;max-width:590px}
+.about-statement em{color:#8a806d}
+.bio{border-top:1px solid var(--line)}
+.bio-row{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:11px}
+.bio-row span{color:var(--muted)}.bio-row b{text-align:right;font-weight:700}
+.timeline{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:.48fr 1.52fr;gap:35px;padding:26px 0;border-bottom:1px solid var(--line)}
+.when{font-size:10px;letter-spacing:1.5px;color:#8a806d;font-weight:850;text-transform:uppercase}
+.item h3{margin:0;font-size:16px;letter-spacing:-.2px}.company{font-size:11px;color:var(--muted);margin-top:3px}
+.item p{font-size:12px;color:var(--muted);line-height:1.85;max-width:720px;margin:11px 0 0}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.skill-card{padding:24px;background:var(--paper);border:1px solid var(--line);min-height:190px}
+.skill-card small{font-size:9px;letter-spacing:1.5px;color:#8a806d;font-weight:850}
+.skill-card h3{font:24px Georgia,serif;margin:15px 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px}.tags span{font-size:10px;padding:6px 9px;background:#eae6dc;color:#57564f}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.project-art{height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:#d7d1c4}
+.project:nth-child(2) .project-art{background:#a7a49a}.project:nth-child(3) .project-art{background:#c3b8a7}.project:nth-child(4) .project-art{background:#555650}
+.art-label{font:clamp(30px,5vw,58px) Georgia,serif;color:#f9f6ee;letter-spacing:-2px;z-index:1;text-align:center}
+.project-art:before,.project-art:after{content:"";position:absolute;border:1px solid #ffffff70;border-radius:50%;width:230px;height:230px}
+.project-art:after{width:165px;height:165px}
+.project-body{padding:22px 23px 24px}
+.project-meta{display:flex;justify-content:space-between;gap:15px;color:#8a806d;font-size:9px;letter-spacing:1.3px;text-transform:uppercase;font-weight:800}
+.project h3{font:24px Georgia,serif;margin:9px 0 7px}.project p{font-size:12px;color:var(--muted);margin:0 0 14px}
+.project-link{font-size:10px;font-weight:850;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid #aaa598;padding-bottom:3px}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:12px}
+.gallery-tile{min-height:220px;background:#bdb6a8;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:17px;color:white}
+.gallery-tile:nth-child(2){background:#77776f;min-height:270px}.gallery-tile:nth-child(3){background:#d0c6b5;color:#393832}.gallery-tile:nth-child(4){background:#545650;min-height:170px}.gallery-tile:nth-child(5){background:#aaa294;min-height:170px}
+.gallery-tile:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #ffffff75;border-radius:50%;right:-35px;top:-30px}
+.gallery-tile span{position:relative;z-index:1;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:800}
+.cert-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.cert{display:flex;gap:16px;padding:19px;border:1px solid var(--line);background:var(--paper);align-items:flex-start}
+.cert-icon{width:38px;height:42px;border:1px solid #bdb5a7;display:grid;place-items:center;color:#8a806d;font:20px Georgia,serif;flex-shrink:0}
+.cert h3{font-size:13px;margin:0}.cert p{font-size:10px;color:var(--muted);margin:4px 0 0}
+.contact{background:var(--dark);color:#fff;padding:75px 0}.contact-grid{display:flex;justify-content:space-between;align-items:center;gap:35px}
+.contact h2{margin-top:14px}.contact p{color:#c7c5bd;font-size:12px;max-width:540px}.contact .eyebrow{color:#c4bba9}.contact .eyebrow:before{background:#c4bba9}
+footer{background:#1b1b19;color:#aaa79e;padding:20px 0;font-size:9px;letter-spacing:1px}.foot{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:800px){.wrap{width:calc(100% - 36px)}.nav{height:68px}nav{gap:12px}nav a{font-size:9px}nav .nav-btn{display:none}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr;gap:42px}.visual{max-width:290px;margin:0 auto}.section{padding:62px 0}.section-top{grid-template-columns:1fr;gap:8px;margin-bottom:28px}.about-grid{grid-template-columns:1fr;gap:30px}.skills-grid{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile{min-height:190px!important}.contact-grid{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{width:calc(100% - 30px)}nav{gap:8px}nav a{font-size:8px;letter-spacing:.5px}.hero-stats{gap:16px}.stat strong{font-size:21px}.item{grid-template-columns:1fr;gap:7px}.skills-grid,.project-grid,.cert-list{grid-template-columns:1fr}.project-art{height:190px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-tile:first-child{grid-column:span 2}.foot{flex-direction:column;gap:5px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">EC<span> / </span>PORTFOLIO</a>
+<nav aria-label="Main navigation">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a class="nav-btn" href="#contact">Contact ↗</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Professional Portfolio · 2026</div>
+<h1>Ethan Carter.<br><em>Work with</em> purpose.</h1>
+<p class="hero-copy">A multidisciplinary business and operations professional who turns ideas into organized, meaningful outcomes. Explore selected projects, career milestones, and the skills behind the work.</p>
+<div class="hero-actions"><a class="btn btn-light" href="#projects">Explore career showcase ↗</a><a class="btn btn-outline" href="#contact">Let's connect</a></div>
+<div class="hero-stats"><div class="stat"><strong>04+</strong><span>Years of experience</span></div><div class="stat"><strong>12</strong><span>Projects delivered</span></div><div class="stat"><strong>08</strong><span>Certifications</span></div></div>
+</div>
+<div class="visual"><div class="portrait"><div class="initials">EC</div></div><div class="visual-caption"><span>Ethan Carter</span><span>Career profile / 01</span></div></div>
+</div></section>
+
+<section class="section light" id="about"><div class="wrap">
+<div class="section-top"><div class="num">01 / ABOUT ME</div><div><h2>A clear perspective.<br>A thoughtful approach.</h2><p class="lead">A professional introduction, personal values, and the direction guiding my career.</p></div></div>
+<div class="about-grid"><p class="about-statement">“I enjoy bringing structure to ambitious ideas — combining <em>analytical thinking</em>, collaboration, and purposeful execution to create work that matters.”</p>
+<div class="bio"><div class="bio-row"><span>Full name</span><b>Ethan Carter</b></div><div class="bio-row"><span>Location</span><b>Yogyakarta, Indonesia</b></div><div class="bio-row"><span>Professional field</span><b>Business & Operations</b></div><div class="bio-row"><span>Languages</span><b>English · Indonesian</b></div><div class="bio-row"><span>Availability</span><b>Open to opportunities</b></div><div class="bio-row"><span>Email</span><b>ethan.carter@email.com</b></div></div></div>
+</div></section>
+
+<section class="section" id="education"><div class="wrap">
+<div class="section-top"><div class="num">02 / EDUCATION</div><div><h2>Learning that<br>moves work forward.</h2><p class="lead">Academic foundations and additional learning that support a practical, evidence-led approach.</p></div></div>
+<div class="timeline">
+<article class="item"><div class="when">2020 — 2024</div><div><h3>Bachelor of Business Administration</h3><div class="company">Meridian State University · Yogyakarta, Indonesia</div><p>Focused on business management, operational strategy, organizational behavior, and applied research. Completed team projects in business planning and performance analysis.</p></div></article>
+<article class="item"><div class="when">2023</div><div><h3>Professional Certificate in Data & Digital Productivity</h3><div class="company">Northstar Learning Institute · Online</div><p>Practical learning in spreadsheet analysis, data presentation, workflow documentation, and digital collaboration.</p></div></article>
+</div></div></section>
+
+<section class="section light" id="experience"><div class="wrap">
+<div class="section-top"><div class="num">03 / EXPERIENCE</div><div><h2>Building experience<br>through meaningful work.</h2><p class="lead">Selected professional roles, responsibilities, and contributions across business operations and project coordination.</p></div></div>
+<div class="timeline">
+<article class="item"><div class="when">2024 — Present</div><div><h3>Business Operations Executive</h3><div class="company">Atelier Works Studio · Yogyakarta, Indonesia</div><p>Coordinate recurring operational workflows, prepare performance reports, maintain process documentation, and support cross-functional projects. Partner with internal teams to improve visibility and execution consistency.</p></div></article>
+<article class="item"><div class="when">2022 — 2024</div><div><h3>Project & Administration Associate</h3><div class="company">Forma Creative Agency · Yogyakarta, Indonesia</div><p>Supported project schedules, client documentation, resource tracking, and meeting coordination. Helped teams maintain clear project records and meet delivery milestones.</p></div></article>
+<article class="item"><div class="when">2022</div><div><h3>Business Support Intern</h3><div class="company">Cedar Point Consulting · Yogyakarta, Indonesia</div><p>Assisted with research, data entry, presentation materials, and administrative reporting for internal business improvement initiatives.</p></div></article>
+</div></div></section>
+
+<section class="section dark-soft" id="skills"><div class="wrap">
+<div class="section-top"><div class="num">04 / EXPERTISE</div><div><h2>Skills built for<br>real-world challenges.</h2><p class="lead">A combination of operational knowledge, digital tools, and interpersonal strengths.</p></div></div>
+<div class="skills-grid">
+<article class="skill-card"><small>01 — STRATEGY & DELIVERY</small><h3>Business & Operations</h3><div class="tags"><span>Project Coordination</span><span>Process Improvement</span><span>Operational Planning</span><span>Reporting</span><span>Documentation</span></div></article>
+<article class="skill-card"><small>02 — TOOLS & ANALYSIS</small><h3>Digital & Technical</h3><div class="tags"><span>Microsoft Excel</span><span>PowerPoint</span><span>Google Workspace</span><span>Data Analysis</span><span>Dashboard Design</span></div></article>
+<article class="skill-card"><small>03 — HOW I WORK</small><h3>Professional Skills</h3><div class="tags"><span>Communication</span><span>Critical Thinking</span><span>Problem Solving</span><span>Collaboration</span><span>Adaptability</span></div></article>
+</div></div></section>
+
+<section class="section" id="projects"><div class="wrap">
+<div class="section-top"><div class="num">05 / SELECTED WORK</div><div><h2>Career showcase.</h2><p class="lead">A selection of projects demonstrating planning, analysis, creativity, and measurable outcomes.</p></div></div>
+<div class="project-grid">
+<article class="project"><div class="project-art"><div class="art-label">01 / INSIGHT</div></div><div class="project-body"><div class="project-meta"><span>Data & Analytics</span><span>2025</span></div><h3>Business Performance Dashboard</h3><p>Designed a consolidated dashboard to track key performance indicators, simplify monthly reporting, and help stakeholders identify operational trends.</p><a class="project-link" href="#contact">Project overview ↗</a></div></article>
+<article class="project"><div class="project-art"><div class="art-label">02 / SYSTEM</div></div><div class="project-body"><div class="project-meta"><span>Operations</span><span>2025</span></div><h3>Workflow Optimization</h3><p>Mapped a recurring administrative process and proposed a clearer workflow, reducing handoff confusion and improving task visibility.</p><a class="project-link" href="#contact">Project overview ↗</a></div></article>
+<article class="project"><div class="project-art"><div class="art-label">03 / STRATEGY</div></div><div class="project-body"><div class="project-meta"><span>Research & Planning</span><span>2024</span></div><h3>Market Research Study</h3><p>Collected and organized market information into a concise research summary to support a sample business expansion recommendation.</p><a class="project-link" href="#contact">Project overview ↗</a></div></article>
+<article class="project"><div class="project-art"><div class="art-label">04 / DELIVERY</div></div><div class="project-body"><div class="project-meta"><span>Project Management</span><span>2024</span></div><h3>Community Impact Initiative</h3><p>Coordinated a small community program, including schedules, volunteer communication, activity documentation, and post-event evaluation.</p><a class="project-link" href="#contact">Project overview ↗</a></div></article>
+</div></div></section>
+
+<section class="section light" id="gallery"><div class="wrap">
+<div class="section-top"><div class="num">06 / DOCUMENTATION</div><div><h2>Behind the work.</h2><p class="lead">A visual journal of collaboration, presentations, workshops, and project milestones. Sample gallery visuals for this demo portfolio.</p></div></div>
+<div class="gallery-grid"><div class="gallery-tile"><span>01 — Team collaboration</span></div><div class="gallery-tile"><span>02 — Project presentation</span></div><div class="gallery-tile"><span>03 — Workshop session</span></div><div class="gallery-tile"><span>04 — Research process</span></div><div class="gallery-tile"><span>05 — Community activity</span></div></div>
+</div></section>
+
+<section class="section" id="certificates"><div class="wrap">
+<div class="section-top"><div class="num">07 / CERTIFICATES</div><div><h2>Credentials &<br>continuous learning.</h2><p class="lead">Selected professional development milestones and learning credentials.</p></div></div>
+<div class="cert-list">
+<div class="cert"><div class="cert-icon">✳</div><div><h3>Data Analytics Foundations</h3><p>Northstar Learning Institute · 2025</p></div></div>
+<div class="cert"><div class="cert-icon">✳</div><div><h3>Project Management Essentials</h3><p>Meridian Professional Academy · 2024</p></div></div>
+<div class="cert"><div class="cert-icon">✳</div><div><h3>Advanced Spreadsheet Skills</h3><p>Digital Skills Network · 2024</p></div></div>
+<div class="cert"><div class="cert-icon">✳</div><div><h3>Business Communication</h3><p>Open Learning Center · 2023</p></div></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">08 / CONTACT</div><h2>Let's make the next<br>chapter count.</h2><p>Interested in working together or learning more about my experience? I'd be glad to connect.</p></div><div class="hero-actions"><a class="btn btn-light" href="mailto:ethan.carter@email.com">Email Ethan ↗</a><a class="btn btn-outline" href="ethan_carter_cv.pdf" download>Download CV ↓</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ETHAN CARTER — PROFESSIONAL PORTFOLIO</span><span>BUILT WITH INTENTION · YOGYAKARTA, INDONESIA</span></div></footer>
+</body></html>
